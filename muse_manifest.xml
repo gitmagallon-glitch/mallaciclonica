@@ -1,0 +1,247 @@
+<manifest alg="2" build="2018.1.1.386" opt="false" iceEnabled="true" iceMarkupVersion="2" iceEnabledOptions="link,responsive,cachebuster,textStyling" exportTarget="other" domain="www.mallaciclonica.mx" resolutions="1x" timestamp="1783288376587">
+  <folder name="css">
+    <file name="site_global.css" crc="444006867"/>
+    <file name="catalogo-mallas-y-cercas.css" crc="524119569" ref="catalogo-mallas-y-cercas"/>
+    <file name="nomq_catalogo-mallas-y-cercas.css" crc="3909521952" ref="catalogo-mallas-y-cercas"/>
+    <file name="index.css" crc="3956983643" ref="index"/>
+    <file name="nomq_index.css" crc="3853098204" ref="index"/>
+  </folder>
+  <folder name="scripts">
+    <file name="jquery-1.8.3.min.js" crc="209076791" ref="index:catalogo-mallas-y-cercas"/>
+    <file name="museutils.js" crc="3939489907" ref="index:catalogo-mallas-y-cercas"/>
+    <file name="whatinput.js" crc="86476730" ref="index:catalogo-mallas-y-cercas"/>
+    <file name="museconfig.js" crc="3936894949" ref="index:catalogo-mallas-y-cercas"/>
+    <file name="jquery.watch.js" crc="522499760" ref="index:catalogo-mallas-y-cercas"/>
+    <file name="webpro.js" crc="3856315280" ref="index:catalogo-mallas-y-cercas"/>
+    <file name="musewpslideshow.js" crc="244150766" ref="index:catalogo-mallas-y-cercas"/>
+    <file name="jquery.museoverlay.js" crc="3877667098" ref="index:catalogo-mallas-y-cercas"/>
+    <file name="touchswipe.js" crc="3888935200" ref="index:catalogo-mallas-y-cercas"/>
+    <file name="jquery.musepolyfill.bgsize.js" crc="85124417" ref="index"/>
+    <file name="form_check.php" crc="4108222811" ref="index"/>
+    <file name="form_throttle.php" crc="503802655" ref="index"/>
+    <file name="form_process.php" crc="260214869" ref="index"/>
+    <file name="form-u3090.php" crc="287515624" ref="index"/>
+    <file name="jquery.musemenu.js" crc="4139692962" ref="index:catalogo-mallas-y-cercas"/>
+    <file name="musewpdisclosure.js" crc="4294234138" ref="index:catalogo-mallas-y-cercas"/>
+    <file name="html5shiv.js" crc="4241844378" ref="index:catalogo-mallas-y-cercas"/>
+    <file name="jquery.museresponsive.js" crc="95814420" ref="index:catalogo-mallas-y-cercas"/>
+    <file name="require.js" crc="4177726516" ref="index:catalogo-mallas-y-cercas"/>
+  </folder>
+  <folder name="images">
+    <file name="malla-ciclonica001.jpg" crc="3780044713" seo="true" ref="index">
+      <caption webpage="index" alt=""/>
+      <caption webpage="index" alt=""/>
+      <caption webpage="index" alt=""/>
+      <caption webpage="index" alt=""/>
+    </file>
+    <file name="blank.gif" crc="4208392903" ref="index:catalogo-mallas-y-cercas"/>
+    <file name="malla-ciclonica002.jpg" crc="427084934" seo="true" ref="index">
+      <caption webpage="index" alt=""/>
+      <caption webpage="index" alt=""/>
+      <caption webpage="index" alt=""/>
+      <caption webpage="index" alt=""/>
+    </file>
+    <file name="malla-ciclonica003.jpg" crc="444458662" seo="true" ref="index">
+      <caption webpage="index" alt=""/>
+      <caption webpage="index" alt=""/>
+      <caption webpage="index" alt=""/>
+      <caption webpage="index" alt=""/>
+    </file>
+    <file name="malla-ciclonica004.jpg" crc="30906317" seo="true" ref="index">
+      <caption webpage="index" alt=""/>
+      <caption webpage="index" alt=""/>
+      <caption webpage="index" alt=""/>
+      <caption webpage="index" alt=""/>
+    </file>
+    <file name="malla-ciclonica005.jpg" crc="332952865" seo="true" ref="index">
+      <caption webpage="index" alt=""/>
+      <caption webpage="index" alt=""/>
+      <caption webpage="index" alt=""/>
+      <caption webpage="index" alt=""/>
+    </file>
+    <file name="malla-ciclonica006.jpg" crc="3947421849" seo="true" ref="index">
+      <caption webpage="index" alt=""/>
+      <caption webpage="index" alt=""/>
+      <caption webpage="index" alt=""/>
+      <caption webpage="index" alt=""/>
+    </file>
+    <file name="loading.gif" crc="3815509949" ref="index:catalogo-mallas-y-cercas"/>
+    <file name="malla ciclonica.jpg" crc="408089834" ref="index">
+      <caption webpage="index" alt="NOSOTROS"/>
+    </file>
+    <file name="logo malla ciclonica m.png" crc="3877789079" seo="true" ref="index:catalogo-mallas-y-cercas">
+      <caption webpage="index" alt=""/>
+      <caption webpage="index" alt=""/>
+      <caption webpage="index" alt=""/>
+      <caption webpage="index" alt=""/>
+      <caption webpage="catalogo-mallas-y-cercas" alt=""/>
+      <caption webpage="catalogo-mallas-y-cercas" alt=""/>
+      <caption webpage="catalogo-mallas-y-cercas" alt=""/>
+      <caption webpage="catalogo-mallas-y-cercas" alt=""/>
+    </file>
+    <file name="iconface01.png" crc="328747329" seo="true" ref="index:catalogo-mallas-y-cercas">
+      <caption webpage="index" alt=""/>
+      <caption webpage="index" alt=""/>
+      <caption webpage="index" alt=""/>
+      <caption webpage="index" alt=""/>
+      <caption webpage="catalogo-mallas-y-cercas" alt=""/>
+      <caption webpage="catalogo-mallas-y-cercas" alt=""/>
+      <caption webpage="catalogo-mallas-y-cercas" alt=""/>
+      <caption webpage="catalogo-mallas-y-cercas" alt=""/>
+    </file>
+    <file name="icontik01.png" crc="3893485416" seo="true" ref="index:catalogo-mallas-y-cercas">
+      <caption webpage="index" alt=""/>
+      <caption webpage="index" alt=""/>
+      <caption webpage="index" alt=""/>
+      <caption webpage="index" alt=""/>
+      <caption webpage="catalogo-mallas-y-cercas" alt=""/>
+      <caption webpage="catalogo-mallas-y-cercas" alt=""/>
+      <caption webpage="catalogo-mallas-y-cercas" alt=""/>
+      <caption webpage="catalogo-mallas-y-cercas" alt=""/>
+    </file>
+    <file name="iconinst01.png" crc="4004954076" seo="true" ref="index:catalogo-mallas-y-cercas">
+      <caption webpage="index" alt=""/>
+      <caption webpage="index" alt=""/>
+      <caption webpage="index" alt=""/>
+      <caption webpage="index" alt=""/>
+      <caption webpage="catalogo-mallas-y-cercas" alt=""/>
+      <caption webpage="catalogo-mallas-y-cercas" alt=""/>
+      <caption webpage="catalogo-mallas-y-cercas" alt=""/>
+      <caption webpage="catalogo-mallas-y-cercas" alt=""/>
+    </file>
+    <file name="malla ciclonica-u1912-4-fr.jpg" crc="3800973446" ref="index"/>
+    <file name="malla ciclonica-u1912-4-fr2.jpg" crc="225702690" ref="index"/>
+    <file name="malla ciclonica-u1912-4-fr3.jpg" crc="3852708780" ref="index"/>
+    <file name="catalogo-mallas-y-cercas-favicon.ico" crc="58647225" ref="catalogo-mallas-y-cercas"/>
+    <file name="cerquero001.jpg" crc="117784523" seo="true" ref="catalogo-mallas-y-cercas">
+      <caption webpage="catalogo-mallas-y-cercas" alt=""/>
+      <caption webpage="catalogo-mallas-y-cercas" alt=""/>
+      <caption webpage="catalogo-mallas-y-cercas" alt=""/>
+      <caption webpage="catalogo-mallas-y-cercas" alt=""/>
+    </file>
+    <file name="cerquero002.jpg" crc="461236279" seo="true" ref="catalogo-mallas-y-cercas">
+      <caption webpage="catalogo-mallas-y-cercas" alt=""/>
+      <caption webpage="catalogo-mallas-y-cercas" alt=""/>
+      <caption webpage="catalogo-mallas-y-cercas" alt=""/>
+      <caption webpage="catalogo-mallas-y-cercas" alt=""/>
+    </file>
+    <file name="cerquero003.jpg" crc="4165933501" seo="true" ref="catalogo-mallas-y-cercas">
+      <caption webpage="catalogo-mallas-y-cercas" alt=""/>
+      <caption webpage="catalogo-mallas-y-cercas" alt=""/>
+      <caption webpage="catalogo-mallas-y-cercas" alt=""/>
+      <caption webpage="catalogo-mallas-y-cercas" alt=""/>
+    </file>
+    <file name="cerquero004.jpg" crc="4132321759" seo="true" ref="catalogo-mallas-y-cercas">
+      <caption webpage="catalogo-mallas-y-cercas" alt=""/>
+      <caption webpage="catalogo-mallas-y-cercas" alt=""/>
+      <caption webpage="catalogo-mallas-y-cercas" alt=""/>
+      <caption webpage="catalogo-mallas-y-cercas" alt=""/>
+    </file>
+    <file name="cerquero005.jpg" crc="181365931" seo="true" ref="catalogo-mallas-y-cercas">
+      <caption webpage="catalogo-mallas-y-cercas" alt=""/>
+      <caption webpage="catalogo-mallas-y-cercas" alt=""/>
+      <caption webpage="catalogo-mallas-y-cercas" alt=""/>
+      <caption webpage="catalogo-mallas-y-cercas" alt=""/>
+    </file>
+    <file name="cerquero006.jpg" crc="49395436" seo="true" ref="catalogo-mallas-y-cercas">
+      <caption webpage="catalogo-mallas-y-cercas" alt=""/>
+      <caption webpage="catalogo-mallas-y-cercas" alt=""/>
+      <caption webpage="catalogo-mallas-y-cercas" alt=""/>
+      <caption webpage="catalogo-mallas-y-cercas" alt=""/>
+    </file>
+    <file name="cerquero007.jpg" crc="101191657" seo="true" ref="catalogo-mallas-y-cercas">
+      <caption webpage="catalogo-mallas-y-cercas" alt=""/>
+      <caption webpage="catalogo-mallas-y-cercas" alt=""/>
+      <caption webpage="catalogo-mallas-y-cercas" alt=""/>
+      <caption webpage="catalogo-mallas-y-cercas" alt=""/>
+    </file>
+    <file name="cerquero008.jpg" crc="4068421267" seo="true" ref="catalogo-mallas-y-cercas">
+      <caption webpage="catalogo-mallas-y-cercas" alt=""/>
+      <caption webpage="catalogo-mallas-y-cercas" alt=""/>
+      <caption webpage="catalogo-mallas-y-cercas" alt=""/>
+      <caption webpage="catalogo-mallas-y-cercas" alt=""/>
+    </file>
+    <file name="cerquero009.jpg" crc="285300245" seo="true" ref="catalogo-mallas-y-cercas">
+      <caption webpage="catalogo-mallas-y-cercas" alt=""/>
+      <caption webpage="catalogo-mallas-y-cercas" alt=""/>
+      <caption webpage="catalogo-mallas-y-cercas" alt=""/>
+      <caption webpage="catalogo-mallas-y-cercas" alt=""/>
+    </file>
+    <file name="cerquero010.jpg" crc="428652865" seo="true" ref="catalogo-mallas-y-cercas">
+      <caption webpage="catalogo-mallas-y-cercas" alt=""/>
+      <caption webpage="catalogo-mallas-y-cercas" alt=""/>
+      <caption webpage="catalogo-mallas-y-cercas" alt=""/>
+      <caption webpage="catalogo-mallas-y-cercas" alt=""/>
+    </file>
+    <file name="cerquero011.jpg" crc="3831477665" seo="true" ref="catalogo-mallas-y-cercas">
+      <caption webpage="catalogo-mallas-y-cercas" alt=""/>
+      <caption webpage="catalogo-mallas-y-cercas" alt=""/>
+      <caption webpage="catalogo-mallas-y-cercas" alt=""/>
+      <caption webpage="catalogo-mallas-y-cercas" alt=""/>
+    </file>
+    <file name="cerquero012.jpg" crc="4290565756" seo="true" ref="catalogo-mallas-y-cercas">
+      <caption webpage="catalogo-mallas-y-cercas" alt=""/>
+      <caption webpage="catalogo-mallas-y-cercas" alt=""/>
+      <caption webpage="catalogo-mallas-y-cercas" alt=""/>
+      <caption webpage="catalogo-mallas-y-cercas" alt=""/>
+    </file>
+    <file name="cerquero013.jpg" crc="240761619" seo="true" ref="catalogo-mallas-y-cercas">
+      <caption webpage="catalogo-mallas-y-cercas" alt=""/>
+      <caption webpage="catalogo-mallas-y-cercas" alt=""/>
+      <caption webpage="catalogo-mallas-y-cercas" alt=""/>
+      <caption webpage="catalogo-mallas-y-cercas" alt=""/>
+    </file>
+    <file name="cerquero014.jpg" crc="308931800" seo="true" ref="catalogo-mallas-y-cercas">
+      <caption webpage="catalogo-mallas-y-cercas" alt=""/>
+      <caption webpage="catalogo-mallas-y-cercas" alt=""/>
+      <caption webpage="catalogo-mallas-y-cercas" alt=""/>
+      <caption webpage="catalogo-mallas-y-cercas" alt=""/>
+    </file>
+    <file name="cerquero015.jpg" crc="10787871" seo="true" ref="catalogo-mallas-y-cercas">
+      <caption webpage="catalogo-mallas-y-cercas" alt=""/>
+      <caption webpage="catalogo-mallas-y-cercas" alt=""/>
+      <caption webpage="catalogo-mallas-y-cercas" alt=""/>
+      <caption webpage="catalogo-mallas-y-cercas" alt=""/>
+    </file>
+    <file name="cerquero016.jpg" crc="3939264524" seo="true" ref="catalogo-mallas-y-cercas">
+      <caption webpage="catalogo-mallas-y-cercas" alt=""/>
+      <caption webpage="catalogo-mallas-y-cercas" alt=""/>
+      <caption webpage="catalogo-mallas-y-cercas" alt=""/>
+      <caption webpage="catalogo-mallas-y-cercas" alt=""/>
+    </file>
+    <file name="malla ciclonica2.jpg" crc="488229541" ref="index">
+      <caption webpage="index" alt=" "/>
+    </file>
+    <file name="malla-pvc.jpg" crc="4166464321" ref="index">
+      <caption webpage="index" alt=" "/>
+    </file>
+    <file name="reja-acero.jpg" crc="162503881" ref="index">
+      <caption webpage="index" alt=" "/>
+    </file>
+    <file name="cerca-electrificada .jpg" crc="318210413" ref="index">
+      <caption webpage="index" alt=" "/>
+    </file>
+    <file name="alambre-de-puas .jpg" crc="416082742" ref="index">
+      <caption webpage="index" alt=" "/>
+    </file>
+    <file name="accesorios.jpg" crc="10289263" ref="index">
+      <caption webpage="index" alt=" "/>
+    </file>
+    <file name="banner-malla.jpg" crc="119742989" ref="index">
+      <caption webpage="index" alt="Nos entusiasma la idea de colaborar contigo."/>
+    </file>
+    <file name="malla-ciclónica-méxico-favicon.ico" crc="3773887049" ref="index"/>
+    <file name="mallaciclonica whats ico.png" crc="66074653" seo="true" ref="index:catalogo-mallas-y-cercas">
+      <caption webpage="index" alt=""/>
+      <caption webpage="index" alt=""/>
+      <caption webpage="index" alt=""/>
+      <caption webpage="index" alt=""/>
+      <caption webpage="catalogo-mallas-y-cercas" alt=""/>
+      <caption webpage="catalogo-mallas-y-cercas" alt=""/>
+      <caption webpage="catalogo-mallas-y-cercas" alt=""/>
+      <caption webpage="catalogo-mallas-y-cercas" alt=""/>
+    </file>
+  </folder>
+  <file name="index.html" crc="3816206131" seo="true" mt="1783288355627" redirect="true"/>
+  <file name="catalogo-mallas-y-cercas.html" crc="4227878938" seo="true" mt="1783287992892" redirect="true"/>
+</manifest>
